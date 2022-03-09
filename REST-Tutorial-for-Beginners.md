@@ -348,3 +348,6 @@ Note: The post is not secure or inactive.
 
 **Idempotence: **An idempotent HTTP method is an HTTP method that can be called multiple times without different effects. This method does not matter if you call only once or ten times. The result should be the same. Again, this only applies to the result, not the resource. For example,
 
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/REST%20methods.jpg)
+
+RESTful web services are very popular because they are lightweight, high-maintenance, and commonly used to create APIs for web-based applications.
