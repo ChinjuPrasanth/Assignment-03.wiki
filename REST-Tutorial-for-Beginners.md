@@ -10,6 +10,8 @@
 1. REST technology is generally preferred over more robust Simple Object Access Protocol (SOAP) technology because REST uses less bandwidth and is simpler and more flexible for Internet use.
  1. It is used to retrieve or provide certain information from a web service. All communications via the REST API use HTTP request only.
 
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/rest-api-model-1.png)
+
 ## History of REST API
 
 1. In 2000, Roy Fielding and a group of developers decided to create a standard so that any server could talk to any other server. In his 2000 PhD he defined the REST and the architectural limitations described above. Dissertation at the University of California, Irvine. These universal rules make it easy for developers to integrate software.
