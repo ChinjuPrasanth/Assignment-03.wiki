@@ -1,7 +1,25 @@
 # REST Tutorial for Beginners!
 
 # Table of Contents
+[1. Introduction to REST API](#Introduction-to-REST-API)
 
+[2. RESTful Systems](#RESTful-Systems)
+
+[3. REST API Requests](#REST-API-Requests)
+
+[4. Resources](#Resources)
+
+[5. HTTP Methods](#HTTP-Methods)
+
+[6. Query Parameters](#Query-Parameters)
+
+[7. Headers](#Headers)
+
+[8. Authentication and Authorization](#Authentication-and-Authorization)
+
+[9. Responses](#Responses)
+
+[10. Summary](#Summary)
 
 
 # Introduction to REST API
@@ -38,7 +56,7 @@ Since then, developers have adopted RESTful APIs, which they use to add function
 
 _Let us understand some key terms of RESTful API's:_
 
-# **1. RESTful Systems**
+# **RESTful Systems**
 
 1. REST stands for Representative State Transfer and API stands for Application Program Interface. 
 1. REST is a software architectural style that defines a set of rules that must be used to create web services. 
@@ -77,7 +95,7 @@ api/users/1|GET|Get a user with id=1
 • Always use plurals in the URL to keep an API URI consistent throughout the application.
 • Send the correct HTTP code to indicate a success or error status.
 
-# 2. REST API Request
+# REST API Request
 
 1. The RESTful API is the architectural style of an application program interface (API) that uses HTTP requests to access and use data. 
 1. That data can be used to obtain, store, post, and delete data types that refer to the reading, updating, creating, and deleting activities related to resources.
@@ -275,7 +293,7 @@ The following example shows a request that deletes an existing user.
 * Another option is to publish the resource in pieces. For that scenario, you initiate a file upload as a POST request, and then send a series of POST requests that each append another piece of the resource. 
 * When the resource has been completely uploaded, you make a final POST request to finish the upload.
 
-# 3. Resources
+# Resources
 
 REST Architecture considers all content as a resource. These resources can be text files, Html pages, images, videos or dynamic business data. The REST server provides access to resources and the REST client accesses and modifies resources. Here each source is identified by URI / Global IDs.
 
@@ -326,7 +344,7 @@ The same example of REST resource is now shown using JSON format:
 
 `}`
 
-# 4. HTTP Methods
+# HTTP Methods
 
 In HTTP, there are five commonly used methods in rest-based architecture:
 * POST
@@ -357,7 +375,7 @@ RESTful web services are very popular because they are lightweight, high-mainten
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Rest%20methods%20fig.jpg)
 
-# 5. Query Parameters
+# Query Parameters
 
 * API query parameters can be defined as optional key-value pairs that appear after the question mark in the URL. 
 * Basically, they are extensions of the URL that help determine specific content or functionality based on the data being delivered. 
@@ -393,7 +411,7 @@ Call the Find products service with the additional syntax to get a list of all t
 
 `https://api.ibm.com/scinsights/run/api/products?_where=ge(expectedLeadTime,60)&le(agingThreshold,180)`
 
-# 6. Headers
+# Headers
 
 1. API headers are like an additional source of information for every API call you make. 
 1. Their job is to represent the meta-data associated with an API request and response.
@@ -439,5 +457,10 @@ Like this:
 * These are often called the API key and secret, and the server will provide them in advance.
 Some APIs do not require authentication, but you can use them immediately. But if you get a 401 error after making a request, it may require you to authenticate.
 
+# Authentication and Authorization
+
+
+
+# Responses
 
 
