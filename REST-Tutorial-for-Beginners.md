@@ -38,7 +38,7 @@ Since then, developers have adopted RESTful APIs, which they use to add function
 
 _Let us understand some key terms of RESTful API's:_
 
-1. RESTful Systems
+# **1. RESTful Systems**
 
 1. REST stands for Representative State Transfer and API stands for Application Program Interface. 
 1. REST is a software architectural style that defines a set of rules that must be used to create web services. 
@@ -53,7 +53,7 @@ A rest system includes:
 
 It is important to create REST APIs that meet industry standards, which facilitates development and increases client adoption.
 
-**Rules of the REST API: ** 
+**Rules of the REST API:**
 
 There are some rules to keep in mind when creating REST API endpoints.
 
@@ -265,16 +265,6 @@ The following example shows a request that deletes an existing user.
 # 3. Resources
 
 REST Architecture considers all content as a resource. These resources can be text files, Html pages, images, videos or dynamic business data. The REST server provides access to resources and the REST client accesses and modifies resources. Here each source is identified by URI / Global IDs.
-Here are some possible resources:
-•	Version 1.0.3 of any app release.
-•	The latest edition of any software.
-•	A weblog entry for August 28, 2019.
-•	A road map of Indore.
-•	Some information on salmon fish.
-•	Sales numbers for Q4-2018.
-•	A relationship between 2 acquaintances - Alice and Bob.
-•	The list of open vulnerabilities in the database.
-•	User profile information.
 
 **Representation of REST Resources**
 
@@ -351,3 +341,5 @@ Note: The post is not secure or inactive.
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/REST%20methods.jpg)
 
 RESTful web services are very popular because they are lightweight, high-maintenance, and commonly used to create APIs for web-based applications.
+
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Rest%20methods%20fig.jpg)
