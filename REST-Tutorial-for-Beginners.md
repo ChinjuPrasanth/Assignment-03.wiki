@@ -333,5 +333,18 @@ In HTTP, there are five commonly used methods in rest-based architecture:
 * Delete  
 These are compatible with the Create, Read, Update, and Delete (or CRUD) functions, respectively. There are other commonly used methods such as OPTIONS and HEAD.
 
+![CRUD](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/CRUD-Operations-What-is-REST-API-.png)
 
+**1. GET:** The HTTP GET method is used to read (or retrieve) a representation of a resource. On the secure path, GET provides a representation of XML or JSON and an HTTP response code of 200 (OK). In case of an error, it often returns 404 (not detected) or 400 (bad request).
+
+**1. POST:** POST verb is often used to create new sources. In particular, it is used to create the resources underneath. That is, subject to any other (e.g. parent) resource. When successfully created, return HTTP status 201 and return a location header with link to the newly created resource with 201 HTTP status.
+Note: The post is not secure or inactive.
+
+**1. Put:** It is used to update capabilities. However, the PUT can also be used to create a resource if the client chooses instead of the resource ID server. In other words, if the PUT is to a URI containing the value of a non-existent resource ID. On a successful update, return 200 (or 204) if you do not return any content in the body from a PUT. If PUT is used to create, return HTTP Status 201 to successful creation. PUT is not a safe operation, but it is vulnerable.
+
+**1. Patch: **It is used to modify skills. The patch request should contain only changes to the resource, not the full source. This is similar to PUT, but the body contains a set of instructions that describe how to modify a resource that currently resides on the server to create a new version. This means that the patch should not be just a modified part of the body resource, but should be in the patch language of some kind, such as the JSON patch or the XML patch. The patch is not safe or lifeless.
+
+**1. Delete:** A URI is used to delete a recognized source. If successfully deleted, return HTTP status 200 (OK) along with a response body.
+
+**Idempotence: **An idempotent HTTP method is an HTTP method that can be called multiple times without different effects. This method does not matter if you call only once or ten times. The result should be the same. Again, this only applies to the result, not the resource. For example,
 
