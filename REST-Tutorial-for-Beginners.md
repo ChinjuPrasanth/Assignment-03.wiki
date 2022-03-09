@@ -19,6 +19,7 @@
 1. Flickr launched its own RESTful API in August 2004, enabling bloggers to easily embed images on their sites and social media feeds. Facebook and Twitter released their APIs in 2006, and the sites were scrapped under pressure from developers who created the "Frankenstein" APIs. When Amazon launched Web Services (AWS) Cloud in 2006, developers were able to access data space within minutes using AWS's REST API, and the demand for public APIs increased exponentially.
 
 Since then, developers have adopted RESTful APIs, which they use to add functionality to their websites and applications. Today, REST APIs are considered the "backbone of the Internet".
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Archircture%20of%20rest.PNG)
 
 ## Uses of REST API
 
