@@ -357,7 +357,7 @@ RESTful web services are very popular because they are lightweight, high-mainten
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Rest%20methods%20fig.jpg)
 
-# Query Parameters
+# 5. Query Parameters
 
 * API query parameters can be defined as optional key-value pairs that appear after the question mark in the URL. 
 * Basically, they are extensions of the URL that help determine specific content or functionality based on the data being delivered. 
@@ -393,7 +393,7 @@ Call the Find products service with the additional syntax to get a list of all t
 
 `https://api.ibm.com/scinsights/run/api/products?_where=ge(expectedLeadTime,60)&le(agingThreshold,180)`
 
-# Headers
+# 6. Headers
 
 1. API headers are like an additional source of information for every API call you make. 
 1. Their job is to represent the meta-data associated with an API request and response.
