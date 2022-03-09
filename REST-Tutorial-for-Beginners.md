@@ -95,7 +95,7 @@ api/users/1|GET|Get a user with id=1
 • Always use plurals in the URL to keep an API URI consistent throughout the application.
 • Send the correct HTTP code to indicate a success or error status.
 
-# REST API Request
+# REST API Requests
 
 1. The RESTful API is the architectural style of an application program interface (API) that uses HTTP requests to access and use data. 
 1. That data can be used to obtain, store, post, and delete data types that refer to the reading, updating, creating, and deleting activities related to resources.
@@ -463,4 +463,6 @@ Some APIs do not require authentication, but you can use them immediately. But i
 
 # Responses
 
+
+# Summary
 
