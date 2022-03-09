@@ -19,7 +19,7 @@
 1. Flickr launched its own RESTful API in August 2004, enabling bloggers to easily embed images on their sites and social media feeds. Facebook and Twitter released their APIs in 2006, and the sites were scrapped under pressure from developers who created the "Frankenstein" APIs. When Amazon launched Web Services (AWS) Cloud in 2006, developers were able to access data space within minutes using AWS's REST API, and the demand for public APIs increased exponentially.
 
 Since then, developers have adopted RESTful APIs, which they use to add functionality to their websites and applications. Today, REST APIs are considered the "backbone of the Internet".
-![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Archircture%20of%20rest.PNG)
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Archircture%20of%20rest.jpg)
 
 ## Uses of REST API
 
@@ -60,3 +60,210 @@ There are some rules to keep in mind when creating REST API endpoints.
 •	REST is resource or name based rather than function or function based. This means that the URI of a REST API should always end in a name.
 
 **Example:** / api / users is a good example, but / api? Type = users is a bad example of creating a REST API.
+
+•	HTTP verbs are used to identify activity. Some of the HTTP verbs are - GET, PUT, POST, DELETE, UPDATE, PATCH.
+•	A web application must organize into user-like resources, and then use HTTP verbs such as GET, PUT, POST, and DELETE to modify those resources.
+URL|HTTP Verb|Description
+---|---|---
+api/users|GET|Get all users
+api/users/new|GET|Show form of adding new user
+api/users|POST|Add a user
+api/users/1|PUT|Update a user with id=1
+api/users/1/edit|GET|Show edit form for user with id=1
+api/users/1|DELETE|Delete a user with id=1
+api/users/1|GET|Get a user with id=1
+
+•	Always use plurals in the URL to keep an API URI consistent throughout the application.
+•	Send the correct HTTP code to indicate a success or error status.
+
+# 2. REST API Request
+
+1. The RESTful API is the architectural style of an application program interface (API) that uses HTTP requests to access and use data. 
+1. That data can be used to obtain, store, post, and delete data types that refer to the reading, updating, creating, and deleting activities related to resources.
+For example, for signing in the example URI shows this:
+
+`POST /api/2.2/auth/signin HTTP/1.1`
+
+This indicates that you should make a POST request, using version 2.2 of the REST API, and that the URI should be something like the following:
+
+`http://my-server/api/2.2/auth/signin`
+
+where my-server is the name or IP address of the computer where Tableau Server is installed.
+
+**Sign in**
+
+1. The first REST API request in a session must be a sign-in request. 
+1. This is a POST request that sends the user credentials in the body of the request. 
+1. Because this is a POST request, the request must include the Content-Type header. 
+1. To send your the body of the request block as XML or JSON. 
+For example, the following shows how you send an XML request block:
+
+`POST /api/2.2/auth/signin HTTP/1.1`
+
+`HOST: my-server`
+
+`Content-Type:text/xml`
+
+`<tsRequest>`
+
+  `<credentials name="administrator" password="passw0rd">`
+
+    `<site contentUrl="" />`
+
+  `</credentials>`
+
+`</tsRequest>`
+
+To send the request using JSON by setting the Content-Type to application/json. You can receive the response in JSON or XML by setting the Accept header to application/json or application/xml.
+
+`POST /api/2.2/auth/signin HTTP/1.1`
+
+`HOST: my-server`
+
+`Content-Type:application/json`
+
+`Accept:application/json`
+
+`{`
+  `"credentials": {`
+
+    `"name": "administrator",`
+
+    `"password": "passw0rd",`
+
+    `"site": {`
+
+      `"contentUrl": ""`
+
+    `}`
+
+  `}`
+
+`}`
+
+**To Get a list of resources**
+
+* To get a list of resources like users, you send a GET request. 
+* The request must include an X-Tableau-Auth header with the authentication token that was returned in the Sign In call. 
+* There is no request body.
+The following examples shows a request that gets a list of users.
+
+`GET /api/2.2/sites/9a8b7c6d-5e4f-3a2b-1c0d-9e8f7a6b5c4d/users/users HTTP/1.1`
+
+`HOST: my-server`
+
+`X-Tableau-Auth: 12ab34cd56ef78ab90cd12ef34ab56cd`
+
+**To Create a new resource**
+
+To create a new resource, such as a new user, you send a POST request. The request must include:
+
+•	An X-Tableau-Auth header with the authentication token that was returned in the Sign In call
+•	A Content-Type header set to text/xml or application/xml if you are sending an XML block, or set to application/json for a JSON request block.
+•	A request body with an XML or a JSON block that includes the information for the new resource. 
+The XML and JSON block is defined by an XML schema. The information in the request block depends on what type of resource you're creating.
+The following example shows a request that creates a new user in an XML request. The response returns the ID of the resource you created.
+
+`POST /api/2.2/sites/9a8b7c6d-5e4f-3a2b-1c0d-9e8f7a6b5c4d/users HTTP/1.1`
+
+`HOST: my-server`
+
+`X-Tableau-Auth: 12ab34cd56ef78ab90cd12ef34ab56cd`
+
+`Content-Type: text/xml`
+
+`<tsRequest>`
+
+  `<user name="NewUser" siteRole="Publisher" />`
+
+This example shows the same request in JSON.
+
+`POST /api/2.2/sites/9a8b7c6d-5e4f-3a2b-1c0d-9e8f7a6b5c4d/users HTTP/1.1`
+
+`HOST: my-server`
+
+`X-Tableau-Auth: 12ab34cd56ef78ab90cd12ef34ab56cd`
+
+`Content-Type: application/json`
+
+`{`
+
+  `"user": {`
+
+    `"name": "NewUser1",`
+
+    `"siteRole":  "Publisher"`
+
+  `}`
+
+`}`
+
+**To Update a resource**
+
+To update an existing resource, you send a PUT request and include the ID of the resource that was returned in POST request. The request must include:
+•	An X-Tableau-Auth header with the authentication token that was returned in the Sign In call.
+•	A Content-Type header set to text/xml.
+•	A request body with an XML or JSON block that includes the changes for the existing resource. The XML or JSON block is defined by an XML schema. The information in the request block depends on the type of resource that you're updating.
+The following example shows a request that updates an existing user. The URI includes the ID of the user that was returned from the POST request.
+
+`PUT /api/2.2/sites/9a8b7c6d-5e4f-3a2b-1c0d-9e8f7a6b5c4d/users/9f9e9d9c-8b8a-8f8e-7d7c-7b7a6f6d6e6d HTTP/1.1`
+
+`HOST: my-server`
+
+`X-Tableau-Auth: 12ab34cd56ef78ab90cd12ef34ab56cd`
+
+`Content-Type: text/xml`
+
+`<tsRequest>`
+
+  `<user fullName="NewUser2" siteRole="ViewerWithPublish" />`
+
+`</tsRequest>`
+
+This example shows the same request in JSON.
+
+`PUT /api/2.2/sites/9a8b7c6d-5e4f-3a2b-1c0d-9e8f7a6b5c4d/users/9f9e9d9c-8b8a-8f8e-7d7c-7b7a6f6d6e6d HTTP/1.1`
+
+`HOST: my-server`
+
+`X-Tableau-Auth: 12ab34cd56ef78ab90cd12ef34ab56cd`
+
+`Content-Type: application/json`
+
+`{`
+
+  `"user": {`
+
+    `"fullName": "NewUser2",`
+
+    `"siteRole":  "ViewerWithPublish"`
+
+  `}`
+
+`}`
+
+**To Delete a resource**
+
+To remove resource, you send a DELETE request. The request must include an X-Tableau-Auth header with the authentication token that was returned in the Sign In call. There is no request body.
+
+The following example shows a request that deletes an existing user.
+
+`DELETE /api/2.2/sites/d0356794-bb9d-4c5c-b43d-ec384a2baf5a/users/2798bf2f-964d-4cf6-994a-0744c4555f84 HTTP/1.1`
+
+`HOST: my-server`
+
+`X-Tableau-Auth: 12ab34cd56ef78ab90cd12ef34ab56cd`
+
+**To Publish a resource**
+
+* To publish a resource such as a data source or a workbook, you have two options. You can publish the resource using a single call. 
+* In that case, you create a POST request with the content type of multipart/mixed, and you include the resource in the body of the request.
+* Another option is to publish the resource in pieces. For that scenario, you initiate a file upload as a POST request, and then send a series of POST requests that each append another piece of the resource. 
+* When the resource has been completely uploaded, you make a final POST request to finish the upload.
+
+# 2. Resources
+
+
+
+
+
