@@ -35,11 +35,17 @@ _Let us understand some key terms of RESTful API's:_
 
 1. RESTful Systems
 
-REST stands for Representative State Transfer and API stands for Application Program Interface. REST is a software architectural style that defines a set of rules that must be used to create web services. Web services that follow the REST architectural style are called **RESTful web services**. It allows systems that request access and management of web resources using unified and predetermined rules. Interference on REST-based systems is done through the Internet's** Hypertext Transfer Protocol (HTTP)**.
+1. REST stands for Representative State Transfer and API stands for Application Program Interface. 
+1. REST is a software architectural style that defines a set of rules that must be used to create web services. 
+1. Web services that follow the REST architectural style are called **RESTful web services**. 
+1. It allows systems that request access and management of web resources using unified and predetermined rules. 
+1. Interference on REST-based systems is done through the Internet's** Hypertext Transfer Protocol (HTTP)**.
+
 A rest system includes:
 
 1. Client requesting resources.
 1. Server with resources.
+
 It is important to create REST APIs that meet industry standards, which facilitates development and increases client adoption.
 
 **Rules of the REST API: ** 
