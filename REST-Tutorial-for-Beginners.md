@@ -395,7 +395,49 @@ Call the Find products service with the additional syntax to get a list of all t
 
 # Headers
 
+1. API headers are like an additional source of information for every API call you make. 
+1. Their job is to represent the meta-data associated with an API request and response.
 
+API headlines tell you about:
+
+* Request and Response Body
+* Request approval
+* Response caching
+* Response cookies
+
+**Where can I find the headers in my API request?**
+
+* The headers will appear in the message body. 
+* This is part of the data included in the request or response. 
+* Headers usually come after the request line or response line.
+* Headers are a key-value pair in clear-text string format separated by colon.
+check out the example below:
+`⁇`
+
+  `"Key 1": "value 1",`
+
+  `"key2": "value2",`
+
+  `"key3": "value3",`
+
+`⁇`
+**Examples of API Headers**
+
+Here are some of the most common API headers you encounter when testing any API.
+
+1. Authentication: Contains authentication credentials for HTTP authentication.
+1. WWW-Authenticate: The server may send this as an initial response if any kind of authentication is required before responding to the original source requested. Often this title follows response code 401, which means "illegal".
+1. Accept-Charset: This header is equipped with the request and tells the server the acceptable character sets (for example UTF-8, ISO-8859-1, Windows-1251, etc.).
+1. Content-type: Tells the client the type of media (eg application / json, application / javascript, etc.) to which a response was sent. This is an important header field to assist the client on how to properly process the response body.
+1. Cache-control: The server-defined cache policy for this response allows the client to store and reuse a cached response as long as the cache-control title defines it.
+If the API key is listed as a header, you need to set it in the title option of your HTTP request.
+Like this:
+`headers: {'Authorization': '[your API key]'}`
+
+**What headers does this API have?**
+* The most common for you are the headers used to authenticate. 
+* These are often called the API key and secret, and the server will provide them in advance.
+Some APIs do not require authentication, but you can use them immediately. But if you get a 401 error after making a request, it may require you to authenticate.
 
 
 
