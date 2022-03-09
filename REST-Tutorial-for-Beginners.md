@@ -31,6 +31,8 @@ Since then, developers have adopted RESTful APIs, which they use to add function
 1. After that, a response is returned from the server in the form of a resource, which can be anything like HTML, XML, image or JSON. 
 1. But now JSON is the most popular format used in web services.
 
+![Working of REST API](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Working%20of%20REST.jpg)
+
 _Let us understand some key terms of RESTful API's:_
 
 1. RESTful Systems
