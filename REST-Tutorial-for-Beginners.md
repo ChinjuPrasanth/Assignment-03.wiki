@@ -63,6 +63,7 @@ There are some rules to keep in mind when creating REST API endpoints.
 
 •	HTTP verbs are used to identify activity. Some of the HTTP verbs are - GET, PUT, POST, DELETE, UPDATE, PATCH.
 •	A web application must organize into user-like resources, and then use HTTP verbs such as GET, PUT, POST, and DELETE to modify those resources.
+
 URL|HTTP Verb|Description
 ---|---|---
 api/users|GET|Get all users
@@ -261,9 +262,76 @@ The following example shows a request that deletes an existing user.
 * Another option is to publish the resource in pieces. For that scenario, you initiate a file upload as a POST request, and then send a series of POST requests that each append another piece of the resource. 
 * When the resource has been completely uploaded, you make a final POST request to finish the upload.
 
-# 2. Resources
+# 3. Resources
 
+REST Architecture considers all content as a resource. These resources can be text files, Html pages, images, videos or dynamic business data. The REST server provides access to resources and the REST client accesses and modifies resources. Here each source is identified by URI / Global IDs.
+Here are some possible resources:
+•	Version 1.0.3 of any app release.
+•	The latest edition of any software.
+•	A weblog entry for August 28, 2019.
+•	A road map of Indore.
+•	Some information on salmon fish.
+•	Sales numbers for Q4-2018.
+•	A relationship between 2 acquaintances - Alice and Bob.
+•	The list of open vulnerabilities in the database.
+•	User profile information.
 
+**Representation of REST Resources**
+
+1. There are various formats for representing REST resources, such as XML, text-based, and JSON. 
+1. But JSON and XML are the two most popular forms of representing resources. 
+1. REST does not impose any restrictions on the representation of resources in the REST to any specific format. 
+1. It all depends on the choice and need of the project and the developer. Therefore, you can use any format to represent resources in REST. 
+
+The following example is shown in the XML format that shows the user's profile information:
+
+`<root>`
+
+   `<Data>`
+
+      `<UserGUID>4f1764fe-b3d3-ce7c-0f08-0ef09d834b7e</UserGUID>`
+
+      `<FullName>Alex</FullName>`
+
+      `<ProfilePic>http://localhost/9c0977f4-877a-8138-4fbb-a524edf20437.jpg</ProfilePic>`
+
+   `</Data>`
+
+   `<Message>Success</Message>`
+
+   `<ResponseCode>200</ResponseCode>`
+
+`</root>`
+
+The same example of REST resource is now shown using JSON format:
+
+`{`
+
+  `"ResponseCode": 200,`
+
+  `"Message": "Success",`
+
+  `"Data": {`
+
+    `"UserGUID": "4f1764fe-b3d3-ce7c-0f08-0ef09d834b7e",`
+
+    `"FullName": "Alex",`
+
+    `"ProfilePic": "http:\/\/localhost\/9c0977f4-877a-8138-4fbb-a524edf20437.jpg"`
+
+  `}`
+
+`}`
+
+# 4. HTTP Methods
+
+In HTTP, there are five commonly used methods in rest-based architecture:
+* POST
+* GET
+* PUT
+* Patch
+* Delete  
+These are compatible with the Create, Read, Update, and Delete (or CRUD) functions, respectively. There are other commonly used methods such as OPTIONS and HEAD.
 
 
 
