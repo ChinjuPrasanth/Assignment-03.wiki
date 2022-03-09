@@ -74,13 +74,16 @@ api/users/1/edit|GET|Show edit form for user with id=1
 api/users/1|DELETE|Delete a user with id=1
 api/users/1|GET|Get a user with id=1
 
-•	Always use plurals in the URL to keep an API URI consistent throughout the application.
-•	Send the correct HTTP code to indicate a success or error status.
+• Always use plurals in the URL to keep an API URI consistent throughout the application.
+• Send the correct HTTP code to indicate a success or error status.
 
 # 2. REST API Request
 
 1. The RESTful API is the architectural style of an application program interface (API) that uses HTTP requests to access and use data. 
 1. That data can be used to obtain, store, post, and delete data types that refer to the reading, updating, creating, and deleting activities related to resources.
+
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/request.png)
+
 For example, for signing in the example URI shows this:
 
 `POST /api/2.2/auth/signin HTTP/1.1`
@@ -159,10 +162,14 @@ The following examples shows a request that gets a list of users.
 
 To create a new resource, such as a new user, you send a POST request. The request must include:
 
-•	An X-Tableau-Auth header with the authentication token that was returned in the Sign In call
-•	A Content-Type header set to text/xml or application/xml if you are sending an XML block, or set to application/json for a JSON request block.
-•	A request body with an XML or a JSON block that includes the information for the new resource. 
+• An X-Tableau-Auth header with the authentication token that was returned in the Sign In call.
+
+• A Content-Type header set to text/xml or application/xml if you are sending an XML block, or set to application/json for a JSON request block.
+
+• A request body with an XML or a JSON block that includes the information for the new resource. 
+
 The XML and JSON block is defined by an XML schema. The information in the request block depends on what type of resource you're creating.
+
 The following example shows a request that creates a new user in an XML request. The response returns the ID of the resource you created.
 
 `POST /api/2.2/sites/9a8b7c6d-5e4f-3a2b-1c0d-9e8f7a6b5c4d/users HTTP/1.1`
@@ -202,9 +209,15 @@ This example shows the same request in JSON.
 **To Update a resource**
 
 To update an existing resource, you send a PUT request and include the ID of the resource that was returned in POST request. The request must include:
-•	An X-Tableau-Auth header with the authentication token that was returned in the Sign In call.
-•	A Content-Type header set to text/xml.
-•	A request body with an XML or JSON block that includes the changes for the existing resource. The XML or JSON block is defined by an XML schema. The information in the request block depends on the type of resource that you're updating.
+
+• An X-Tableau-Auth header with the authentication token that was returned in the Sign In call.
+
+• A Content-Type header set to text/xml.
+
+• A request body with an XML or JSON block that includes the changes for the existing resource. The XML or JSON block is defined by an XML schema. 
+
+* The information in the request block depends on the type of resource that you're updating.
+
 The following example shows a request that updates an existing user. The URI includes the ID of the user that was returned from the POST request.
 
 `PUT /api/2.2/sites/9a8b7c6d-5e4f-3a2b-1c0d-9e8f7a6b5c4d/users/9f9e9d9c-8b8a-8f8e-7d7c-7b7a6f6d6e6d HTTP/1.1`
@@ -332,7 +345,7 @@ Note: The post is not secure or inactive.
 
 **1. Put:** It is used to update capabilities. However, the PUT can also be used to create a resource if the client chooses instead of the resource ID server. In other words, if the PUT is to a URI containing the value of a non-existent resource ID. On a successful update, return 200 (or 204) if you do not return any content in the body from a PUT. If PUT is used to create, return HTTP Status 201 to successful creation. PUT is not a safe operation, but it is vulnerable.
 
-**1. Patch: **It is used to modify skills. The patch request should contain only changes to the resource, not the full source. This is similar to PUT, but the body contains a set of instructions that describe how to modify a resource that currently resides on the server to create a new version. This means that the patch should not be just a modified part of the body resource, but should be in the patch language of some kind, such as the JSON patch or the XML patch. The patch is not safe or lifeless.
+**1. Patch:**It is used to modify skills. The patch request should contain only changes to the resource, not the full source. This is similar to PUT, but the body contains a set of instructions that describe how to modify a resource that currently resides on the server to create a new version. This means that the patch should not be just a modified part of the body resource, but should be in the patch language of some kind, such as the JSON patch or the XML patch. The patch is not safe or lifeless.
 
 **1. Delete:** A URI is used to delete a recognized source. If successfully deleted, return HTTP status 200 (OK) along with a response body.
 
@@ -343,3 +356,46 @@ Note: The post is not secure or inactive.
 RESTful web services are very popular because they are lightweight, high-maintenance, and commonly used to create APIs for web-based applications.
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Rest%20methods%20fig.jpg)
+
+# Query Parameters
+
+* API query parameters can be defined as optional key-value pairs that appear after the question mark in the URL. 
+* Basically, they are extensions of the URL that help determine specific content or functionality based on the data being delivered. 
+* Inquiry parameters are added with a ‘?’ At the end of the URL. 
+* The question mark is used to distinguish path and query parameters.
+
+If you want to add multiple query parameters, place a '&' symbol between them, which is called the query string. It can present different types of objects of different lengths such as arrays, strings and numbers.
+
+**Query Parameter Examples**
+1. https://example.com/articles?sort=ASC&page=2
+In this URL, there are two query parameters, sort, and page, with ASC and 2 being their values, respectively.
+
+1. http//www.techopedia.com/search.aspx?q=database&ion-all
+In the URL above, the bolded values after the ‘?’ are the query parameters, q=database&ion-all (query string).
+
+**Use of Query Parameters**
+1. There are several cases where the use of investigative parameters is guaranteed. 
+1. They can be used to filter criteria, sort criteria, or represent the current page number in a page archive.
+1.  Additionally, query parameters can be used in data recovery API requests. 
+1. To extend the functionality of the API, they can be switched to different modes.
+
+Operator|Syntax|Sample Request
+---|---|---
+And|and|?_where=and(eq(value1,shipment)
+Equals|eq|?_where=eq(value,shipment)
+NOT|not|?_where=not(eq(value,shipment),)
+OR|or|?_where=or(eq(value1,shipment),gt(value2,10))
+Exists|exists|?_where=exists(value,)
+
+**Example**
+
+Call the Find products service with the additional syntax to get a list of all the products in your system that matches your new scope:
+
+`https://api.ibm.com/scinsights/run/api/products?_where=ge(expectedLeadTime,60)&le(agingThreshold,180)`
+
+# Headers
+
+
+
+
+
