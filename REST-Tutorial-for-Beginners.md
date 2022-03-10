@@ -234,23 +234,7 @@ REST Architecture considers all content as a resource. These resources can be te
 
 The following example is shown in the XML format that shows the user's profile information:
 
-`<root>`
-
-   `<Data>`
-
-      `<UserGUID>4f1764fe-b3d3-ce7c-0f08-0ef09d834b7e</UserGUID>`
-
-      `<FullName>Alex</FullName>`
-
-      `<ProfilePic>http://localhost/9c0977f4-877a-8138-4fbb-a524edf20437.jpg</ProfilePic>`
-
-   `</Data>`
-
-   `<Message>Success</Message>`
-
-   `<ResponseCode>200</ResponseCode>`
-
-`</root>`
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Resource%20pic%201.png)
 
 The same example of REST resource is now shown using JSON format:
 
