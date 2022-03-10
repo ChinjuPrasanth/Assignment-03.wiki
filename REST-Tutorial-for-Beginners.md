@@ -348,6 +348,7 @@ Authentication|Authorization
 * Password: Test password
 1. The server can authenticate and then authorize you to access private resource content. The image below shows the content after successful authentication.
 
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Authorization.jpg)
 
 # Responses
 
