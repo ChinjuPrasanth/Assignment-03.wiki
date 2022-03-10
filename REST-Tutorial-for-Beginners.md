@@ -124,6 +124,8 @@ where my-server is the name or IP address of the computer where Tableau Server i
 
 For example, the following shows how you send an XML request block:
 
+
+
 `POST /api/2.2/auth/signin HTTP/1.1`
 
 `HOST: my-server`
