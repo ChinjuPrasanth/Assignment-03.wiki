@@ -111,11 +111,7 @@ api/users/1|GET|Get a user with id=1
 
 For example, for signing in the example URI shows this:
 
-`POST /api/2.2/auth/signin HTTP/1.1`
-
-This indicates that you should make a POST request, using version 2.2 of the REST API, and that the URI should be something like the following:
-
-`http://my-server/api/2.2/auth/signin`
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Request-sign%20in.jpg)
 
 where my-server is the name or IP address of the computer where Tableau Server is installed.
 
@@ -125,6 +121,7 @@ where my-server is the name or IP address of the computer where Tableau Server i
 1. This is a POST request that sends the user credentials in the body of the request. 
 1. Because this is a POST request, the request must include the Content-Type header. 
 1. To send your the body of the request block as XML or JSON. 
+
 For example, the following shows how you send an XML request block:
 
 `POST /api/2.2/auth/signin HTTP/1.1`
