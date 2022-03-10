@@ -19,9 +19,6 @@
 
 [9. Responses](#Responses)
 
-[10. Summary](#Summary)
-
-
 # Introduction to REST API
 
 1. Representational State Transfer (REST) is an architectural style that defines a set of restrictions that must be used to create web services. The REST API is a simple and flexible way to access web services without any processing.
@@ -45,6 +42,8 @@ Here is the historical timeline of the REST APIs:
 1. 2006-present: Today, RESTful APIs are fully adopted by developers - they are used to add functionality to their websites and applications. Postman simplifies the process of building an API and makes collaborations more efficient so you can quickly create APIs.
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Archircture%20of%20rest.jpg)
+
+[Back to top](#Introduction-to-REST-API)
 
 ## Uses of REST API
 
@@ -77,6 +76,8 @@ A rest system includes:
 1. Server with resources.
 
 It is important to create REST APIs that meet industry standards, which facilitates development and increases client adoption.
+
+[Back to top](#Working-of-REST-API)
 
 **Rules of the REST API:**
 
@@ -136,6 +137,8 @@ The following examples shows a request that gets a list of users.
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/3.jpg)
 
+[Back to top](#REST-API-Requests)
+
 **To Create a new resource**
 
 To create a new resource, such as a new user, you send a POST request. The request must include:
@@ -176,6 +179,8 @@ This example shows the same request in JSON.
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/7.jpg)
 
+[Back to top](#To Create-a-new-resource)
+
 **To Delete a resource**
 
 To remove resource, you send a DELETE request. The request must include an X-Tableau-Auth header with the authentication token that was returned in the Sign In call. There is no request body.
@@ -210,6 +215,8 @@ The following example is shown in the XML format that shows the user's profile i
 The same example of REST resource is now shown using JSON format:
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Resource%20pic2.png)
+
+[Back to top](#Resources)
 
 # HTTP Methods
 
@@ -260,6 +267,8 @@ In this URL, there are two query parameters, sort, and page, with ASC and 2 bein
 1. http//www.techopedia.com/search.aspx?q=database&ion-all
 
 In the URL above, the bolded values after the ‘?’ are the query parameters, q=database&ion-all (query string).
+
+[Back to top](#HTTP-Methods)
 
 **Use of Query Parameters**
 
@@ -331,6 +340,8 @@ Like this:
 * These are often called the API key and secret, and the server will provide them in advance.
 Some APIs do not require authentication, but you can use them immediately. But if you get a 401 error after making a request, it may require you to authenticate.
 
+[Back to top](#Headers)
+
 # Authentication and Authorization
 
 Authentication|Authorization
@@ -369,11 +380,14 @@ In the code above we are making an HTTP GET request to the last point. We have n
 
 The output clearly states that we have been given an "invalid or expired authentication key" error. This means that either the authentication information is missing or the information provided is invalid. Finally, the server rejects our request and gives an error response.
 
+[Back to top](#Authentication-and-Authorization)
+
 # Responses
 
 When you send a REST request, the device will respond with a structured response in JSON format. The exact structure of the response depends on the source and URI of the request, but all responses are the same. The response includes all available sources from any point in the API.
 
 In terms of API response, it can be simple XML or JSON or any other media type. Additionally, sometimes different applications use a REST API. Of these, one application may require response in XML format and the other in JSON format. We can develop such a REST API by programming them to send responses according to the input header of the HTTP request.
+
 The Student class (Data Model/Object) will look something like this (using Java):
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/response1.png)
@@ -384,8 +398,10 @@ The XML response will be something like this:
 
 The JSON response will be something like this:
 
-
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/response3.png)
 
 The above response is not a complete response, only a response body. An HTTP response contains the status line, headers, and message / response body.
-# Summary
+
+[Back to top](#REST-Tutorial-for-Beginners!)
+
 
