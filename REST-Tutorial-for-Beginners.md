@@ -238,23 +238,7 @@ The following example is shown in the XML format that shows the user's profile i
 
 The same example of REST resource is now shown using JSON format:
 
-`{`
-
-  `"ResponseCode": 200,`
-
-  `"Message": "Success",`
-
-  `"Data": {`
-
-    `"UserGUID": "4f1764fe-b3d3-ce7c-0f08-0ef09d834b7e",`
-
-    `"FullName": "Alex",`
-
-    `"ProfilePic": "http:\/\/localhost\/9c0977f4-877a-8138-4fbb-a524edf20437.jpg"`
-
-  `}`
-
-`}`
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Resource%20pic2.png)
 
 # HTTP Methods
 
