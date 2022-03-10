@@ -376,6 +376,7 @@ When you send a REST request, the device will respond with a structured response
 In terms of API response, it can be simple XML or JSON or any other media type. Additionally, sometimes different applications use a REST API. Of these, one application may require response in XML format and the other in JSON format. We can develop such a REST API by programming them to send responses according to the input header of the HTTP request.
 The Student class (Data Model/Object) will look something like this (using Java):
 
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/response1.png)
 
 The XML response will be something like this:
 
