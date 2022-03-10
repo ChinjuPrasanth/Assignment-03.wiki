@@ -32,11 +32,18 @@
 
 ## History of REST API
 
-1. In 2000, Roy Fielding and a group of developers decided to create a standard so that any server could talk to any other server. In his 2000 PhD he defined the REST and the architectural limitations described above. Dissertation at the University of California, Irvine. These universal rules make it easy for developers to integrate software.
-1. Salesforce was the first company to sell an API in 2000 as part of its "Internet as a Service" package. However, only a few developers can use the complex XML API. EBay then created a REST API that expanded its market share to any site that could access its API. This caught the attention of another e-commerce giant, and in 2002 Amazon announced its API.
-1. Flickr launched its own RESTful API in August 2004, enabling bloggers to easily embed images on their sites and social media feeds. Facebook and Twitter released their APIs in 2006, and the sites were scrapped under pressure from developers who created the "Frankenstein" APIs. When Amazon launched Web Services (AWS) Cloud in 2006, developers were able to access data space within minutes using AWS's REST API, and the demand for public APIs increased exponentially.
+Here is the historical timeline of the REST APIs:
 
-Since then, developers have adopted RESTful APIs, which they use to add functionality to their websites and applications. Today, REST APIs are considered the "backbone of the Internet".
+1. Before the break: Developers used SOAP to integrate APIs into an XML document handwriting using Remote Procedure Call (RPC). The developers will then specify the endpoint and post their SOAP envelope to that endpoint.
+
+1. 2000: A group of developers, including Roy Fielding, decided to create a standard so that one server could talk to another server. He defined the restrictions for REST APIs. Because these rules are universal, it is easy for developers to integrate the required software.
+
+1. 2002: In 2002, eBay developed its REST API, expanding its market reach to any site where its API was accessible. As a result, another e-commerce giant, Amazon, announced their API in 2002.
+
+1. 2004-2006: In 2004, Flickr launched its RESTful API, enabling bloggers to easily embed images into their sites and their social media feeds. Then, two years later, Facebook and Twitter released their APIs.
+
+1. 2006-present: Today, RESTful APIs are fully adopted by developers - they are used to add functionality to their websites and applications. Postman simplifies the process of building an API and makes collaborations more efficient so you can quickly create APIs.
+
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Archircture%20of%20rest.jpg)
 
 ## Uses of REST API
