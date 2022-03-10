@@ -152,6 +152,10 @@ The following example shows a request that creates a new user in an XML request.
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/4.jpg)
 
+This example shows the same request in JSON.
+
+
+
 **To Update a resource**
 
 To update an existing resource, you send a PUT request and include the ID of the resource that was returned in POST request. The request must include:
