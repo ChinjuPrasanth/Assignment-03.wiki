@@ -402,6 +402,6 @@ The JSON response will be something like this:
 
 The above response is not a complete response, only a response body. An HTTP response contains the status line, headers, and message / response body.
 
-[Back to top](#REST-Tutorial-for-Beginners!)
+[Back to top](#Table-of-Contents)
 
 
