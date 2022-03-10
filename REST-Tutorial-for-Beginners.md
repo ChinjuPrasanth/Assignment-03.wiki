@@ -119,14 +119,12 @@ where my-server is the name or IP address of the computer where Tableau Server i
 1. Because this is a POST request, the request must include the Content-Type header. 
 1. To send your the body of the request block as XML or JSON. 
 
-![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Request-sign%20in.jpg)
-
 For example, the following shows how you send an XML request block:
 
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Request-sign%20in.jpg)
 
+The following example shows a request that creates a new user in an XML request. The response returns the ID of the resource you created.
 
-
-To send the request using JSON by setting the Content-Type to application/json. You can receive the response in JSON or XML by setting the Accept header to application/json or application/xml.
 
 `POST /api/2.2/auth/signin HTTP/1.1`
 
