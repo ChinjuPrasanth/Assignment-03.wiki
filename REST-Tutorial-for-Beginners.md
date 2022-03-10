@@ -180,13 +180,10 @@ This example shows the same request in JSON.
 
 To remove resource, you send a DELETE request. The request must include an X-Tableau-Auth header with the authentication token that was returned in the Sign In call. There is no request body.
 
-The following example shows a request that deletes an existing user.
+The following example shows a request that deletes an existing user:
 
-`DELETE /api/2.2/sites/d0356794-bb9d-4c5c-b43d-ec384a2baf5a/users/2798bf2f-964d-4cf6-994a-0744c4555f84 HTTP/1.1`
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/8.jpg)
 
-`HOST: my-server`
-
-`X-Tableau-Auth: 12ab34cd56ef78ab90cd12ef34ab56cd`
 
 **To Publish a resource**
 
@@ -255,13 +252,17 @@ RESTful web services are very popular because they are lightweight, high-mainten
 If you want to add multiple query parameters, place a '&' symbol between them, which is called the query string. It can present different types of objects of different lengths such as arrays, strings and numbers.
 
 **Query Parameter Examples**
+
 1. https://example.com/articles?sort=ASC&page=2
+
 In this URL, there are two query parameters, sort, and page, with ASC and 2 being their values, respectively.
 
 1. http//www.techopedia.com/search.aspx?q=database&ion-all
+
 In the URL above, the bolded values after the ‘?’ are the query parameters, q=database&ion-all (query string).
 
 **Use of Query Parameters**
+
 1. There are several cases where the use of investigative parameters is guaranteed. 
 1. They can be used to filter criteria, sort criteria, or represent the current page number in a page archive.
 1.  Additionally, query parameters can be used in data recovery API requests. 
@@ -299,6 +300,7 @@ API headlines tell you about:
 * This is part of the data included in the request or response. 
 * Headers usually come after the request line or response line.
 * Headers are a key-value pair in clear-text string format separated by colon.
+
 check out the example below:
 `⁇`
 
