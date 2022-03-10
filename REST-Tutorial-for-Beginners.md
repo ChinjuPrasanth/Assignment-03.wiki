@@ -126,19 +126,15 @@ The following example shows a request using JSON by setting the Content-Type to 
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/2.jpg)
 
-
 **To Get a list of resources**
 
 * To get a list of resources like users, you send a GET request. 
 * The request must include an X-Tableau-Auth header with the authentication token that was returned in the Sign In call. 
 * There is no request body.
+
 The following examples shows a request that gets a list of users.
 
-`GET /api/2.2/sites/9a8b7c6d-5e4f-3a2b-1c0d-9e8f7a6b5c4d/users/users HTTP/1.1`
-
-`HOST: my-server`
-
-`X-Tableau-Auth: 12ab34cd56ef78ab90cd12ef34ab56cd`
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/3.jpg)
 
 **To Create a new resource**
 
