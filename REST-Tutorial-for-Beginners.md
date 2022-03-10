@@ -108,9 +108,6 @@ api/users/1|GET|Get a user with id=1
 1. That data can be used to obtain, store, post, and delete data types that refer to the reading, updating, creating, and deleting activities related to resources.
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/request.png)
-![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/2.jpg)
-
-where my-server is the name or IP address of the computer where Tableau Server is installed.
 
 **Sign in**
 
@@ -123,33 +120,12 @@ For example, the following shows how you send an XML request block:
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Request-sign%20in.jpg)
 
-The following example shows a request that creates a new user in an XML request. The response returns the ID of the resource you created.
+where my-server is the name or IP address of the computer where Tableau Server is installed.
 
+The following example shows a request using JSON by setting the Content-Type to application/json. You can receive the response in JSON or XML by setting the Accept header to application/json or application/xml.
 
-`POST /api/2.2/auth/signin HTTP/1.1`
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/2.jpg)
 
-`HOST: my-server`
-
-`Content-Type:application/json`
-
-`Accept:application/json`
-
-`{`
-  `"credentials": {`
-
-    `"name": "administrator",`
-
-    `"password": "passw0rd",`
-
-    `"site": {`
-
-      `"contentUrl": ""`
-
-    `}`
-
-  `}`
-
-`}`
 
 **To Get a list of resources**
 
