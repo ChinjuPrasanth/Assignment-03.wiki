@@ -82,12 +82,12 @@ It is important to create REST APIs that meet industry standards, which facilita
 
 There are some rules to keep in mind when creating REST API endpoints.
 
-•	REST is resource or name based rather than function or function based. This means that the URI of a REST API should always end in a name.
+• REST is resource or name based rather than function or function based. This means that the URI of a REST API should always end in a name.
 
 **Example:** / api / users is a good example, but / api? Type = users is a bad example of creating a REST API.
 
-•	HTTP verbs are used to identify activity. Some of the HTTP verbs are - GET, PUT, POST, DELETE, UPDATE, PATCH.
-•	A web application must organize into user-like resources, and then use HTTP verbs such as GET, PUT, POST, and DELETE to modify those resources.
+• HTTP verbs are used to identify activity. Some of the HTTP verbs are - GET, PUT, POST, DELETE, UPDATE, PATCH.
+• A web application must organize into user-like resources, and then use HTTP verbs such as GET, PUT, POST, and DELETE to modify those resources.
 
 URL|HTTP Verb|Description
 ---|---|---
@@ -253,7 +253,7 @@ If you want to add multiple query parameters, place a '&' symbol between them, w
 
 **Query Parameter Examples**
 
-1. https://example.com/articles?sort=ASC&page=2
+1. //https://example.com/articles?sort=ASC&page=2
 
 In this URL, there are two query parameters, sort, and page, with ASC and 2 being their values, respectively.
 
@@ -302,6 +302,7 @@ API headlines tell you about:
 * Headers are a key-value pair in clear-text string format separated by colon.
 
 check out the example below:
+
 `⁇`
 
   `"Key 1": "value 1",`
@@ -311,6 +312,7 @@ check out the example below:
   `"key3": "value3",`
 
 `⁇`
+
 **Examples of API Headers**
 
 Here are some of the most common API headers you encounter when testing any API.
@@ -331,6 +333,20 @@ Some APIs do not require authentication, but you can use them immediately. But i
 
 # Authentication and Authorization
 
+Authentication|Authorization
+---|---
+* Authentication verifies who the user is.|* Authorization determines what resources a user can access.
+* It works through passwords, one-time pins, biometric information, and other information provided or entered by the users.|* It works through settings that are implemented and maintained by the organizations.
+* It is the first step of a good identity and access management process.|* It always takes place after authentication.
+* It is visible to and partially changeable by the user.|* It is not visible or changeable by the user.
+
+**What is Authorization and How does Authorization works in REST Web Services**
+
+1. Authorization is the process of giving access to another. If you have the authority then you have access to that resource. Now you need to present the credentials to be accepted, and as we discussed earlier that process is called authentication. Authorization and authentication are therefore closely related terms and are often used interchangeably.
+1. Before concluding the tutorial, let us look at the contents of the private source at the URL mentioned above. To do so, enter the following credentials
+* Username: ToolsQA
+* Password: Test password
+1. The server can authenticate and then authorize you to access private resource content. The image below shows the content after successful authentication.
 
 
 # Responses
