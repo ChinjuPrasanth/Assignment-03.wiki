@@ -361,8 +361,7 @@ For e.g. while logging into your email account, you prove that you are you by pr
 * A REST request may have a special title, Authorization Header, which may contain any form of credentials (username and password). Upon receipt of a request with an authorization header, the server can validate credentials and allow you to access private resources.
 In the code below we will type the URL and try to see what response we get:
 
-
-
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Authentication%20code.png)
 
 In the code above we are making an HTTP GET request to the last point. We have not added any authorized title to this code. So the expected behavior is that we will get the authorization error. If you perform this test, you will get the following output.
 
