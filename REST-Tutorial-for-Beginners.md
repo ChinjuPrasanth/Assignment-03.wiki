@@ -365,13 +365,26 @@ In the code below we will type the URL and try to see what response we get:
 
 In the code above we are making an HTTP GET request to the last point. We have not added any authorized title to this code. So the expected behavior is that we will get the authorization error. If you perform this test, you will get the following output.
 
-
-
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Authentication%20code2.png)
 
 The output clearly states that we have been given an "invalid or expired authentication key" error. This means that either the authentication information is missing or the information provided is invalid. Finally, the server rejects our request and gives an error response.
 
 # Responses
 
+When you send a REST request, the device will respond with a structured response in JSON format. The exact structure of the response depends on the source and URI of the request, but all responses are the same. The response includes all available sources from any point in the API.
 
+In terms of API response, it can be simple XML or JSON or any other media type. Additionally, sometimes different applications use a REST API. Of these, one application may require response in XML format and the other in JSON format. We can develop such a REST API by programming them to send responses according to the input header of the HTTP request.
+The Student class (Data Model/Object) will look something like this (using Java):
+
+
+The XML response will be something like this:
+
+
+
+The JSON response will be something like this:
+
+
+
+The above response is not a complete response, only a response body. An HTTP response contains the status line, headers, and message / response body.
 # Summary
 
