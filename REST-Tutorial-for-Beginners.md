@@ -174,25 +174,7 @@ The following example shows a request that updates an existing user. The URI inc
 
 This example shows the same request in JSON.
 
-`PUT /api/2.2/sites/9a8b7c6d-5e4f-3a2b-1c0d-9e8f7a6b5c4d/users/9f9e9d9c-8b8a-8f8e-7d7c-7b7a6f6d6e6d HTTP/1.1`
-
-`HOST: my-server`
-
-`X-Tableau-Auth: 12ab34cd56ef78ab90cd12ef34ab56cd`
-
-`Content-Type: application/json`
-
-`{`
-
-  `"user": {`
-
-    `"fullName": "NewUser2",`
-
-    `"siteRole":  "ViewerWithPublish"`
-
-  `}`
-
-`}`
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/7.jpg)
 
 **To Delete a resource**
 
