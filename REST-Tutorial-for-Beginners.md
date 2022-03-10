@@ -340,15 +340,36 @@ Authentication|Authorization
 * It is the first step of a good identity and access management process.|* It always takes place after authentication.
 * It is visible to and partially changeable by the user.|* It is not visible or changeable by the user.
 
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/authentication%20and%20authorization.png)
+
 **What is Authorization and How does Authorization works in REST Web Services**
 
-1. Authorization is the process of giving access to another. If you have the authority then you have access to that resource. Now you need to present the credentials to be accepted, and as we discussed earlier that process is called authentication. Authorization and authentication are therefore closely related terms and are often used interchangeably.
-1. Before concluding the tutorial, let us look at the contents of the private source at the URL mentioned above. To do so, enter the following credentials
-* Username: ToolsQA
-* Password: Test password
+1. Authorization is the  process involves sending credentials from a remote access client to a remote access server in plain text or encrypted form using an authentication protocol. Authentication is the confirmation that the connection attempt is permissible. Recognition occurs after successful authentication.
+1. It is the process of giving access to another. If you have the authority then you have access to that resource. Now you need to present the credentials to be accepted, and as we discussed earlier that process is called authentication. Authorization and authentication are therefore closely related terms and are often used interchangeably.
 1. The server can authenticate and then authorize you to access private resource content. The image below shows the content after successful authentication.
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Authorization.jpg)
+
+**Authentication**
+
+Authentication is the process of proving that you are the person you want to be.
+
+For e.g. while logging into your email account, you prove that you are you by providing a Username and a Password. If you have the Username and the Password you are who you profess to be. This is what Authentication means.
+
+**Basic Authentication Flow**
+
+* A REST request may have a special title, Authorization Header, which may contain any form of credentials (username and password). Upon receipt of a request with an authorization header, the server can validate credentials and allow you to access private resources.
+In the code below we will type the URL and try to see what response we get:
+
+
+
+
+In the code above we are making an HTTP GET request to the last point. We have not added any authorized title to this code. So the expected behavior is that we will get the authorization error. If you perform this test, you will get the following output.
+
+
+
+
+The output clearly states that we have been given an "invalid or expired authentication key" error. This means that either the authentication information is missing or the information provided is invalid. Finally, the server rejects our request and gives an error response.
 
 # Responses
 
