@@ -179,7 +179,7 @@ This example shows the same request in JSON.
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/7.jpg)
 
-[Back to top](#To Create-a-new-resource)
+[Back to top](#To-Create-a-new-resource)
 
 **To Delete a resource**
 
@@ -188,7 +188,6 @@ To remove resource, you send a DELETE request. The request must include an X-Tab
 The following example shows a request that deletes an existing user:
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/8.jpg)
-
 
 **To Publish a resource**
 
