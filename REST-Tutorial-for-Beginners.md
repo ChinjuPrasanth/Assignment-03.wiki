@@ -108,10 +108,7 @@ api/users/1|GET|Get a user with id=1
 1. That data can be used to obtain, store, post, and delete data types that refer to the reading, updating, creating, and deleting activities related to resources.
 
 ![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/request.png)
-
-For example, for signing in the example URI shows this:
-
-![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Request-sign%20in.jpg)
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/2.jpg)
 
 where my-server is the name or IP address of the computer where Tableau Server is installed.
 
@@ -122,25 +119,12 @@ where my-server is the name or IP address of the computer where Tableau Server i
 1. Because this is a POST request, the request must include the Content-Type header. 
 1. To send your the body of the request block as XML or JSON. 
 
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/Request-sign%20in.jpg)
+
 For example, the following shows how you send an XML request block:
 
 
 
-`POST /api/2.2/auth/signin HTTP/1.1`
-
-`HOST: my-server`
-
-`Content-Type:text/xml`
-
-`<tsRequest>`
-
-  `<credentials name="administrator" password="passw0rd">`
-
-    `<site contentUrl="" />`
-
-  `</credentials>`
-
-`</tsRequest>`
 
 To send the request using JSON by setting the Content-Type to application/json. You can receive the response in JSON or XML by setting the Accept header to application/json or application/xml.
 
