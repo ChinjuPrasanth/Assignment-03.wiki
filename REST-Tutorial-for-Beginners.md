@@ -178,17 +178,7 @@ The XML and JSON block is defined by an XML schema. The information in the reque
 
 The following example shows a request that creates a new user in an XML request. The response returns the ID of the resource you created.
 
-`POST /api/2.2/sites/9a8b7c6d-5e4f-3a2b-1c0d-9e8f7a6b5c4d/users HTTP/1.1`
-
-`HOST: my-server`
-
-`X-Tableau-Auth: 12ab34cd56ef78ab90cd12ef34ab56cd`
-
-`Content-Type: text/xml`
-
-`<tsRequest>`
-
-  `<user name="NewUser" siteRole="Publisher" />`
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/4.jpg)
 
 This example shows the same request in JSON.
 
