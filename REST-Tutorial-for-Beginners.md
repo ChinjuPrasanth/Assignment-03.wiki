@@ -154,7 +154,7 @@ The following example shows a request that creates a new user in an XML request.
 
 This example shows the same request in JSON.
 
-
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/5.jpg)
 
 **To Update a resource**
 
