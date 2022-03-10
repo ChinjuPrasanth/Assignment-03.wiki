@@ -380,7 +380,7 @@ The Student class (Data Model/Object) will look something like this (using Java)
 
 The XML response will be something like this:
 
-
+![](https://github.com/ChinjuPrasanth/Assignment-03/blob/main/response2.png)
 
 The JSON response will be something like this:
 
